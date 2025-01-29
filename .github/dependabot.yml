@@ -6,13 +6,13 @@
 version: 2
 updates:
   - package-ecosystem: "npm" # See documentation for possible values
-    directory: "/front" # Location of package manifests
+    directory: "/frontend" # Location of package manifests
     schedule:
       interval: "daily"
 
 version: 2
 updates:
   - package-ecosystem: "maven" # See documentation for possible values
-    directory: "/back" # Location of package manifests
+    directory: "/backend" # Location of package manifests
     schedule:
       interval: "daily"
