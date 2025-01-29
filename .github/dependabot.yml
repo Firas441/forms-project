@@ -12,7 +12,7 @@ updates:
 
 version: 2
 updates:
-  - package-ecosystem: "mvn" # See documentation for possible values
+  - package-ecosystem: "maven" # See documentation for possible values
     directory: "/back" # Location of package manifests
     schedule:
       interval: "daily"
